@@ -9,7 +9,7 @@ Incluye la documentación y el código fuente de cada TPO.
 |---|---|
 | [`TPO1_app/`](./TPO1_app/) | App Android **AgendaSalud** (Kotlin + Jetpack Compose) |
 | [`TPO1_backend/`](./TPO1_backend/) | Backend del equipo (FastAPI + MongoDB), desplegado en Vercel |
-| [`docs/`](./docs/) | Consigna, preentrega, **documento de la entrega final** y **videos de la demo** |
+| [`docs/`](./docs/) | Consigna, preentrega, **documento de la entrega final**, **videos de la demo** y **presentación + video final** |
 
 ---
 
@@ -28,6 +28,27 @@ Los profesionales independientes de psicología, psicopedagogía y fonoaudiolog�
 - Funciona **sin internet** (offline-first): todo se guarda cifrado en el celular y se **sincroniza cifrado** con el backend del equipo para no perder los datos al cambiar de celular.
 
 **Problema → Usuario → Solución → Valor:** agenda y cobros dispersos → profesional independiente que atiende solo → app móvil offline-first con datos cifrados → ver la disponibilidad y los saldos en segundos, sin perder información.
+
+## Presentación y video de la entrega final
+
+En [`docs/video_presentacion_final/`](./docs/video_presentacion_final/):
+
+| Archivo | Contenido |
+|---|---|
+| [Video AgendaSalud — Entrega final.mp4](<./docs/video_presentacion_final/Video AgendaSalud — Entrega final.mp4>) (8:47) | **Video de la presentación final**: slides narradas y, en el bloque 4, la demo en un emulador en miniatura sobre la presentación |
+| [Presentacion AgendaSalud — Entrega final.pptx](<./docs/video_presentacion_final/Presentacion AgendaSalud — Entrega final.pptx>) | Presentación (14 slides, organizadas en los 7 bloques del guion) |
+| [Guion video AgendaSalud — Entrega final.docx](<./docs/video_presentacion_final/Guion video AgendaSalud — Entrega final.docx>) | Guion del video: bloques, tiempos, quién habla y qué se muestra |
+| [`audios_para_presentacion/`](./docs/video_presentacion_final/audios_para_presentacion/) | Narración grabada por bloque (`.m4a`), usada en el video |
+
+| Bloque del video | Inicio |
+|---|---|
+| 1 · Introducción y problema | 0:00 |
+| 2 · Arquitectura de la app | 1:09 |
+| 3 · Backend: FastAPI, Vercel y base de datos | 3:18 |
+| 4 · Demo de funcionalidades | 4:57 |
+| 5 · Calidad: Nielsen, offline-first y pruebas | 6:52 |
+| 6 · Decisiones y limitaciones | 8:15 |
+| 7 · Cierre | 8:35 |
 
 ## Demo en video
 
@@ -160,6 +181,7 @@ Para empezar de cero en el emulador: `adb shell pm clear ar.edu.fguerrero.da1.ag
 | Documento | Contenido |
 |---|---|
 | [`docs/…Entrega final.docx`](./docs/) | Documento de la entrega final: preentrega + secciones 19 a 33 de la Etapa 2 |
+| [`docs/video_presentacion_final/`](./docs/video_presentacion_final/) | Presentación (`.pptx`), guion, audios y video de la entrega final |
 | [`docs/…Preentrega.md`](./docs/) | Preentrega aprobada (09/10/2026) |
 | [`docs/TPOA_2026.pdf`](./docs/TPOA_2026.pdf) | Consigna del TPO |
 | [`TPO1_app/IMPLEMENTACION.md`](./TPO1_app/IMPLEMENTACION.md) | Documentación técnica de la app: pantallas, arquitectura, datos, seguridad, tests |
